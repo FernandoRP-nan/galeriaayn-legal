@@ -15,13 +15,13 @@
         Aplicación: GaleriaAYN · Package: com.nanrroti.galeriaayn<br />
         Responsable: Nancrow<br />
         Contacto: <a href="mailto:fernando.rdz.prianti@gmail.com">fernando.rdz.prianti@gmail.com</a><br />
-        Última actualización: 7 de diciembre de 2026
+        Última actualización: 21 de diciembre de 2026
       </p>
     </header>
     <p class="langs"><a href="../">← Volver</a> <a href="#es">Español</a> <a href="#en">English</a></p>
     <article id="es" lang="es">
       <h2>Resumen</h2>
-      <p>GaleriaAYN es una galería de fotos y vídeos que funciona <strong>en tu teléfono</strong>. No tiene cuentas, no incluye publicidad ni herramientas de analítica o publicidad de terceros, y no envía tus fotos, vídeos ni su información a servidores del desarrollador. <strong>Ningún dato sale de tu dispositivo desde la app</strong>; la compra de GaleriaAYN Pro la gestiona Google Play.</p>
+      <p>GaleriaAYN es una galería de fotos y vídeos que funciona <strong>en tu teléfono</strong>. No tiene cuentas, no incluye publicidad ni herramientas de analítica o publicidad de terceros, y no envía tus fotos, vídeos, grabaciones de voz ni su información a servidores del desarrollador. <strong>Tus fotos, vídeos y grabaciones no salen de tu dispositivo desde la app</strong>, salvo cuando tú los compartes. La compra de GaleriaAYN Pro la gestiona Google Play, y el componente ML Kit de Google puede enviar a Google datos técnicos de diagnóstico (ver «Conexiones a Internet»).</p>
 
       <h2>Qué datos usa la app y para qué</h2>
       <div class="table-wrap"><table>
@@ -32,6 +32,8 @@
           <tr><td>Miniaturas, huellas de similitud, preferencias</td><td>Caché y ajustes locales</td><td>No</td></tr>
           <tr><td>Análisis inteligente (opcional, Pro): etiquetas de objetos, rostros agrupados como «Personas», texto en fotos (OCR), recorte de fondo de stickers</td><td>Buscar y organizar. Se procesa <strong>en el dispositivo</strong> con ML Kit; el resultado se guarda solo en el teléfono y puedes borrar el índice en Ajustes</td><td>No</td></tr>
           <tr><td>Bóveda privada y bloqueo (huella/PIN del sistema)</td><td>Proteger carpetas. La autenticación la hace Android; la app no recibe ni guarda tu huella</td><td>No</td></tr>
+          <tr><td>Grabaciones de voz para stickers (opcional)</td><td>Solo si eliges «Grabar voz» al añadir sonido a un sticker: se graban hasta 10 segundos con el micrófono y el audio se guarda en el almacenamiento privado de la app junto al paquete. La app no graba en segundo plano ni en ningún otro momento</td><td>Solo si tú envías el paquete a WhatsApp</td></tr>
+          <tr><td>Ubicación guardada en tus fotos (coordenadas GPS del EXIF)</td><td>Se muestra como texto en «Información» de la foto. La app no la guarda en su índice ni la envía a ningún sitio</td><td>No</td></tr>
           <tr><td>Estado de compra de Pro</td><td>Saber si desbloqueaste Pro. Lo gestiona Google Play; la app guarda en el teléfono solo un indicador «comprado»</td><td>Google Play lo procesa según sus propias políticas</td></tr>
         </tbody>
       </table></div>
@@ -40,27 +42,30 @@
       <ul>
         <li>No pedimos cuenta ni registro.</li>
         <li>No mostramos anuncios ni usamos SDK de publicidad.</li>
-        <li>No usamos Firebase, Crashlytics ni analítica de terceros en la versión de Google Play.</li>
+        <li>No usamos Firebase, Crashlytics ni SDK de analítica en la versión de Google Play.</li>
         <li>No vendemos ni compartimos datos personales.</li>
-        <li>No accedemos a contactos, micrófono, SMS ni a tu ubicación del dispositivo.</li>
+        <li>No accedemos a contactos, SMS, cámara ni a la ubicación actual de tu dispositivo (GPS o red).</li>
+        <li>No usamos el micrófono salvo mientras grabas voz para un sticker.</li>
       </ul>
 
       <h2>Conexiones a Internet</h2>
       <p>La app solo usa Internet para:</p>
       <ul>
         <li><strong>Google Play</strong> (compra y restauración de GaleriaAYN Pro).</li>
-        <li><strong>Componentes de Google Play Services / ML Kit</strong>, que pueden descargar modelos de reconocimiento la primera vez que usas funciones inteligentes. Es Google quien realiza esa descarga.</li>
+        <li><strong>Componentes de Google Play Services / ML Kit</strong>, que pueden descargar modelos de reconocimiento la primera vez que usas funciones inteligentes. Es Google quien realiza esa descarga. Según Google, ML Kit también puede enviar a Google datos técnicos (información del dispositivo y de la app, identificadores, métricas de rendimiento, configuración de la API y códigos de error) para diagnóstico y analítica de uso, cifrados con HTTPS y sin cederlos a terceros. Esos datos no incluyen tus fotos ni los resultados del análisis. Detalle: <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a>.</li>
       </ul>
       <p><strong>Ubicación de una foto:</strong> la app no carga mapas ni usa servicios de mapas. Si una foto contiene coordenadas GPS, el diálogo de información las muestra como texto y ofrece el botón «Abrir en mapas», que solo lanza el intento estándar de Android <code>geo:</code> para que la abra la app de mapas que elijas. Nuestra app no envía las coordenadas a ningún servidor; lo que ocurra después se rige por la política de la app de mapas elegida.</p>
 
       <h2>Compartir</h2>
-      <p>La app solo comparte contenido cuando <strong>tú</strong> lo eliges: con el menú «Compartir» de Android, o al enviar un paquete de stickers a WhatsApp o Telegram. En ese momento los archivos van a la app que elijas y se rigen por su política.</p>
+      <p>La app solo comparte contenido cuando <strong>tú</strong> lo eliges: con el menú «Compartir» de Android, o al enviar un paquete de stickers a WhatsApp (con sus sonidos, si los tiene) o a Telegram. En ese momento los archivos van a la app que elijas y se rigen por su política.</p>
 
       <h2>Permisos de Android</h2>
       <ul>
         <li><strong>Fotos y vídeos (READ_MEDIA_IMAGES, READ_MEDIA_VIDEO, READ_MEDIA_VISUAL_USER_SELECTED; en Android 12 o anterior, READ_EXTERNAL_STORAGE):</strong> mostrar y organizar tu galería. Puedes conceder acceso parcial.</li>
         <li><strong>Notificaciones (POST_NOTIFICATIONS):</strong> mostrar el avance de la indexación o de tareas de organización en segundo plano.</li>
-        <li><strong>Servicio en primer plano (tipo sincronización de datos):</strong> mantener la indexación de tu galería mientras la app trabaja en segundo plano.</li>
+        <li><strong>Gestión de medios (MANAGE_MEDIA, opcional, Android 12 o posterior):</strong> mover, enviar a la papelera y borrar fotos y vídeos sin que Android pida confirmación en cada operación. Se concede en los ajustes del sistema.</li>
+        <li><strong>Ubicación de tus medios (ACCESS_MEDIA_LOCATION):</strong> Android exige este permiso, junto con el anterior, para modificar fotos sin pedir confirmación, porque una modificación podría exponer la ubicación guardada en ellas. Con él la app puede leer las coordenadas GPS que ya contienen tus fotos; solo las muestra en «Información». No da acceso a la ubicación actual del dispositivo.</li>
+        <li><strong>Micrófono (RECORD_AUDIO, opcional):</strong> se pide solo la primera vez que eliges «Grabar voz» para el sonido de un sticker. Si lo deniegas, puedes usar un archivo de audio en su lugar.</li>
         <li><strong>Biometría (USE_BIOMETRIC):</strong> desbloquear la bóveda privada o el bloqueo de la app.</li>
         <li><strong>Facturación de Google Play (BILLING):</strong> comprar Pro.</li>
         <li><strong>Internet y estado de red:</strong> ver arriba.</li>
@@ -69,7 +74,7 @@
       <p>Puedes revocar los permisos en cualquier momento desde los ajustes del sistema.</p>
 
       <h2>Almacenamiento y copias de seguridad</h2>
-      <p>Los datos de la app (índice, miniaturas, preferencias) están en el almacenamiento privado de la aplicación y se eliminan al desinstalarla. Tus fotos y vídeos permanecen en sus carpetas. Android puede incluir las preferencias de la app en las copias de seguridad automáticas de tu cuenta de Google, según la configuración de tu teléfono.</p>
+      <p>Los datos de la app (índice, miniaturas, preferencias) están en el almacenamiento privado de la aplicación y se eliminan al desinstalarla. Tus fotos y vídeos permanecen en sus carpetas. Los paquetes de stickers y sus sonidos también se guardan en el almacenamiento privado de la app y se eliminan al desinstalarla. Android puede incluir las preferencias de la app en las copias de seguridad automáticas de tu cuenta de Google, según la configuración de tu teléfono.</p>
 
       <h2>Menores</h2>
       <p>La app no está dirigida a menores de 13 años y no recopila datos de menores de forma consciente.</p>
@@ -86,11 +91,11 @@
         App: GaleriaAYN · Package: com.nanrroti.galeriaayn<br />
         Controller: Nancrow<br />
         Contact: <a href="mailto:fernando.rdz.prianti@gmail.com">fernando.rdz.prianti@gmail.com</a><br />
-        Last updated: December 7, 2026
+        Last updated: December 21, 2026
       </p>
 
       <h2>Summary</h2>
-      <p>GaleriaAYN is a photo and video gallery that works <strong>on your phone</strong>. It has no accounts, contains no advertising or third-party analytics/advertising tools, and does not send your photos, videos or their information to the developer's servers. <strong>No data leaves your device from the app</strong>; the purchase of GaleriaAYN Pro is handled by Google Play.</p>
+      <p>GaleriaAYN is a photo and video gallery that works <strong>on your phone</strong>. It has no accounts, contains no advertising or third-party analytics/advertising tools, and does not send your photos, videos, voice recordings or their information to the developer's servers. <strong>Your photos, videos and recordings do not leave your device from the app</strong> unless you share them. The purchase of GaleriaAYN Pro is handled by Google Play, and Google's ML Kit component may send technical diagnostic data to Google (see "Internet connections").</p>
 
       <h2>What data the app uses and why</h2>
       <div class="table-wrap"><table>
@@ -101,6 +106,8 @@
           <tr><td>Thumbnails, similarity fingerprints, preferences</td><td>Local cache and settings</td><td>No</td></tr>
           <tr><td>Smart analysis (optional, Pro): object labels, faces grouped as "People", text in photos (OCR), sticker background removal</td><td>Search and organization. Processed <strong>on the device</strong> with ML Kit; results stay on the phone and you can delete the index in Settings</td><td>No</td></tr>
           <tr><td>Private vault and lock (system fingerprint/PIN)</td><td>Protect folders. Android performs the authentication; the app never receives or stores your fingerprint</td><td>No</td></tr>
+          <tr><td>Voice recordings for stickers (optional)</td><td>Only if you choose "Record voice" when adding a sound to a sticker: up to 10 seconds are recorded with the microphone and the audio is saved in the app's private storage with the pack. The app never records in the background or at any other time</td><td>Only if you send the pack to WhatsApp</td></tr>
+          <tr><td>Location stored in your photos (EXIF GPS coordinates)</td><td>Shown as text in the photo's "Info" sheet. The app does not store it in its index or send it anywhere</td><td>No</td></tr>
           <tr><td>Pro purchase status</td><td>Know whether you unlocked Pro. Handled by Google Play; the app only keeps a "purchased" flag on the phone</td><td>Processed by Google Play under its own policies</td></tr>
         </tbody>
       </table></div>
@@ -109,27 +116,30 @@
       <ul>
         <li>No account or sign-up.</li>
         <li>No ads and no advertising SDKs.</li>
-        <li>No Firebase, Crashlytics or third-party analytics in the Google Play version.</li>
+        <li>No Firebase, Crashlytics or analytics SDKs in the Google Play version.</li>
         <li>We do not sell or share personal data.</li>
-        <li>We do not access contacts, microphone, SMS or your device location.</li>
+        <li>We do not access contacts, SMS, the camera or your device's current location (GPS or network).</li>
+        <li>We do not use the microphone except while you record a voice for a sticker.</li>
       </ul>
 
       <h2>Internet connections</h2>
       <p>The app uses the Internet only to:</p>
       <ul>
         <li><strong>Google Play</strong> (purchase and restore GaleriaAYN Pro).</li>
-        <li><strong>Google Play Services / ML Kit components</strong>, which may download recognition models the first time you use smart features. Google performs that download.</li>
+        <li><strong>Google Play Services / ML Kit components</strong>, which may download recognition models the first time you use smart features. Google performs that download. According to Google, ML Kit may also send Google technical data (device and app information, identifiers, performance metrics, API configuration and error codes) for diagnostics and usage analytics, encrypted with HTTPS and not transferred to third parties. That data does not include your photos or the analysis results. Details: <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a>.</li>
       </ul>
       <p><strong>Photo location:</strong> the app does not load maps or use any mapping service. If a photo contains GPS coordinates, the info dialog shows them as text and offers an "Open in maps" button that only fires Android's standard <code>geo:</code> intent so the maps app you choose can open it. Our app does not send the coordinates to any server; what happens next is governed by the policy of the maps app you pick.</p>
 
       <h2>Sharing</h2>
-      <p>The app shares content only when <strong>you</strong> choose to: through Android's Share menu, or when sending a sticker pack to WhatsApp or Telegram. At that point the files go to the app you pick and are governed by its policy.</p>
+      <p>The app shares content only when <strong>you</strong> choose to: through Android's Share menu, or when sending a sticker pack to WhatsApp (with its sounds, if any) or to Telegram. At that point the files go to the app you pick and are governed by its policy.</p>
 
       <h2>Android permissions</h2>
       <ul>
         <li><strong>Photos and videos (READ_MEDIA_IMAGES, READ_MEDIA_VIDEO, READ_MEDIA_VISUAL_USER_SELECTED; READ_EXTERNAL_STORAGE on Android 12 or earlier):</strong> show and organize your gallery. You may grant partial access.</li>
         <li><strong>Notifications (POST_NOTIFICATIONS):</strong> show progress of indexing or background organization tasks.</li>
-        <li><strong>Foreground service (data sync type):</strong> keep gallery indexing running while the app works in the background.</li>
+        <li><strong>Media management (MANAGE_MEDIA, optional, Android 12 or later):</strong> move, trash and delete photos and videos without Android asking for confirmation on every operation. Granted in system settings.</li>
+        <li><strong>Media location (ACCESS_MEDIA_LOCATION):</strong> Android requires this permission, together with the previous one, to modify photos without a confirmation prompt, because a change could expose the location stored in them. With it the app can read the GPS coordinates your photos already contain; it only shows them in "Info". It gives no access to the device's current location.</li>
+        <li><strong>Microphone (RECORD_AUDIO, optional):</strong> requested only the first time you choose "Record voice" for a sticker sound. If you deny it, you can use an audio file instead.</li>
         <li><strong>Biometrics (USE_BIOMETRIC):</strong> unlock the private vault or app lock.</li>
         <li><strong>Google Play Billing (BILLING):</strong> purchase Pro.</li>
         <li><strong>Internet and network state:</strong> see above.</li>
@@ -138,7 +148,7 @@
       <p>You can revoke permissions at any time in system settings.</p>
 
       <h2>Storage and backups</h2>
-      <p>App data (index, thumbnails, preferences) lives in the app's private storage and is deleted when you uninstall. Your photos and videos stay in their folders. Android may include app preferences in your Google account's automatic backups, depending on your phone's settings.</p>
+      <p>App data (index, thumbnails, preferences) lives in the app's private storage and is deleted when you uninstall. Your photos and videos stay in their folders. Sticker packs and their sounds are also kept in the app's private storage and are deleted when you uninstall. Android may include app preferences in your Google account's automatic backups, depending on your phone's settings.</p>
 
       <h2>Children</h2>
       <p>The app is not directed to children under 13 and does not knowingly collect data from children.</p>
