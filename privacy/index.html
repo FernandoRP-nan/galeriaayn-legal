@@ -15,7 +15,7 @@
         Aplicación: GaleriaAYN · Package: com.nanrroti.galeriaayn<br />
         Responsable: Nancrow<br />
         Contacto: <a href="mailto:fernando.rdz.prianti@gmail.com">fernando.rdz.prianti@gmail.com</a><br />
-        Última actualización: 23 de diciembre de 2026
+        Última actualización: 24 de diciembre de 2026
       </p>
     </header>
     <p class="langs"><a href="../">← Volver</a> <a href="#es">Español</a> <a href="#en">English</a></p>
@@ -30,7 +30,7 @@
           <tr><td>Fotos y vídeos del dispositivo</td><td>Mostrarlos, organizarlos, moverlos, editarlos y crear stickers, solo cuando tú lo pides</td><td>No</td></tr>
           <tr><td>Metadatos de los archivos (nombre, tamaño, fecha, tipo)</td><td>Índice local para que la galería sea rápida</td><td>No</td></tr>
           <tr><td>Miniaturas, huellas de similitud, preferencias</td><td>Caché y ajustes locales</td><td>No</td></tr>
-          <tr><td>Análisis inteligente (opcional, Pro): etiquetas de objetos, rostros agrupados como «Personas», texto en fotos (OCR), recorte de fondo de stickers</td><td>Buscar y organizar. Se procesa <strong>en el dispositivo</strong>: la detección de rostros con ML Kit y el reconocimiento (comparar rostros para agruparlos) con el modelo SFace incluido dentro de la app, sin descargas ni conexión; el resultado (incluidas las representaciones numéricas de rostros) se guarda solo en el teléfono, no se sube a la copia de seguridad en la nube y puedes borrar el índice en Ajustes</td><td>No</td></tr>
+          <tr><td>Análisis inteligente (opcional, Pro): etiquetas de objetos, rostros agrupados como «Personas», texto en fotos (OCR), recorte de fondo de stickers</td><td>Buscar y organizar. Se procesa <strong>en el dispositivo</strong>: la detección de rostros con ML Kit y el reconocimiento (comparar rostros para agruparlos) con el modelo SFace incluido dentro de la app, sin descargas ni conexión; el resultado (incluidas las representaciones numéricas de rostros) se guarda solo en el teléfono, no se sube a la copia de seguridad en la nube; los nombres que pongas a una persona también se guardan solo en el teléfono, y la app no identifica a nadie: solo agrupa rostros parecidos. Puedes borrar todo esto (rostros, personas y nombres) en «Personas y objetos» → menú → «Borrar índice de reconocimiento», o desinstalando la app</td><td>No</td></tr>
           <tr><td>Bóveda privada y bloqueo (huella/PIN del sistema)</td><td>Proteger carpetas. La autenticación la hace Android; la app no recibe ni guarda tu huella</td><td>No</td></tr>
           <tr><td>Grabaciones de voz para stickers (opcional)</td><td>Solo si eliges «Grabar voz» al añadir sonido a un sticker: se graban hasta 10 segundos con el micrófono y el audio se guarda en el almacenamiento privado de la app junto al paquete. La app no graba en segundo plano ni en ningún otro momento</td><td>Solo si tú envías el paquete a WhatsApp</td></tr>
           <tr><td>Ubicación guardada en tus fotos (coordenadas GPS del EXIF)</td><td>Se muestra como texto en «Información» de la foto. La app no la guarda en su índice ni la envía a ningún sitio</td><td>No</td></tr>
@@ -43,6 +43,7 @@
         <li>No pedimos cuenta ni registro.</li>
         <li>No mostramos anuncios ni usamos SDK de publicidad.</li>
         <li>No usamos Firebase, Crashlytics ni SDK de analítica en la versión de Google Play.</li>
+        <li>No identificamos a las personas de tus fotos: solo agrupamos rostros parecidos en tu teléfono, y los rostros y sus representaciones numéricas nunca salen del dispositivo.</li>
         <li>No vendemos ni compartimos datos personales.</li>
         <li>No accedemos a contactos, SMS, cámara ni a la ubicación actual de tu dispositivo (GPS o red).</li>
         <li>No usamos el micrófono salvo mientras grabas voz para un sticker.</li>
@@ -74,7 +75,7 @@
       <p>Puedes revocar los permisos en cualquier momento desde los ajustes del sistema.</p>
 
       <h2>Almacenamiento y copias de seguridad</h2>
-      <p>Los datos de la app (índice, miniaturas, preferencias) están en el almacenamiento privado de la aplicación y se eliminan al desinstalarla. Tus fotos y vídeos permanecen en sus carpetas. Los paquetes de stickers y sus sonidos también se guardan en el almacenamiento privado de la app y se eliminan al desinstalarla. Android puede incluir los ajustes de la app (preferencias, carpetas favoritas, paquetes de stickers) en las copias de seguridad automáticas de tu cuenta de Google, según la configuración de tu teléfono. <strong>El índice de la galería, el texto reconocido (OCR), las personas y los rostros no se incluyen en esa copia en la nube</strong>: se vuelven a generar en el nuevo teléfono. Si cambias de teléfono con la transferencia directa, Android puede copiarlos junto con el resto de datos de la app.</p>
+      <p>Los datos de la app (índice, miniaturas, preferencias) están en el almacenamiento privado de la aplicación y se eliminan al desinstalarla. Tus fotos y vídeos permanecen en sus carpetas. Los paquetes de stickers y sus sonidos también se guardan en el almacenamiento privado de la app y se eliminan al desinstalarla. Android puede incluir en las copias de seguridad automáticas de tu cuenta de Google, según la configuración de tu teléfono: los ajustes de la app (incluidas las carpetas favoritas y el bloqueo; el PIN se guarda solo como resumen criptográfico, no en claro), la lista de carpetas excluidas y las portadas de carpeta que hayas elegido (rutas de carpeta), los paquetes de stickers y sus sonidos, y los datos de configuración de la bóveda (su clave, protegida con tu PIN; no los archivos que guardas en ella). <strong>No se incluyen</strong> el índice de la galería, el texto reconocido (OCR), las etiquetas, las personas, los rostros ni sus representaciones numéricas, ni los nombres que hayas puesto a las personas: se vuelven a generar en el teléfono nuevo y los nombres no se recuperan. Esa copia automática la gestiona Google, no la app. En Android 12 o posterior, si cambias de teléfono con la transferencia directa (cable o Wi‑Fi), Android puede copiar al teléfono nuevo también esa información (índice, rostros y nombres) sin pasar por la nube; en Android 11 o anterior no se copia. Además, puedes crear una copia propia en una carpeta que elijas (Ajustes): incluye ajustes, portadas de carpeta y stickers, pero no el índice, los rostros ni las personas.</p>
 
       <h2>Menores</h2>
       <p>La app no está dirigida a menores de 13 años y no recopila datos de menores de forma consciente.</p>
@@ -91,7 +92,7 @@
         App: GaleriaAYN · Package: com.nanrroti.galeriaayn<br />
         Controller: Nancrow<br />
         Contact: <a href="mailto:fernando.rdz.prianti@gmail.com">fernando.rdz.prianti@gmail.com</a><br />
-        Last updated: December 23, 2026
+        Last updated: December 24, 2026
       </p>
 
       <h2>Summary</h2>
@@ -104,7 +105,7 @@
           <tr><td>Photos and videos on the device</td><td>Display, organize, move, edit them and create stickers, only when you ask</td><td>No</td></tr>
           <tr><td>File metadata (name, size, date, type)</td><td>Local index to keep the gallery fast</td><td>No</td></tr>
           <tr><td>Thumbnails, similarity fingerprints, preferences</td><td>Local cache and settings</td><td>No</td></tr>
-          <tr><td>Smart analysis (optional, Pro): object labels, faces grouped as "People", text in photos (OCR), sticker background removal</td><td>Search and organization. Processed <strong>on the device</strong>: face detection with ML Kit and recognition (comparing faces to group them) with the SFace model bundled inside the app, with no download or connection; results (including numeric face representations) stay on the phone and are not uploaded to the cloud backup and you can delete the index in Settings</td><td>No</td></tr>
+          <tr><td>Smart analysis (optional, Pro): object labels, faces grouped as "People", text in photos (OCR), sticker background removal</td><td>Search and organization. Processed <strong>on the device</strong>: face detection with ML Kit and recognition (comparing faces to group them) with the SFace model bundled inside the app, with no download or connection; results (including numeric face representations) stay on the phone and are not uploaded to the cloud backup; names you give to a person are also stored only on the phone, and the app does not identify anyone: it only groups similar faces. You can delete all of this (faces, people and names) in "People and objects" → menu → "Clear recognition index", or by uninstalling the app</td><td>No</td></tr>
           <tr><td>Private vault and lock (system fingerprint/PIN)</td><td>Protect folders. Android performs the authentication; the app never receives or stores your fingerprint</td><td>No</td></tr>
           <tr><td>Voice recordings for stickers (optional)</td><td>Only if you choose "Record voice" when adding a sound to a sticker: up to 10 seconds are recorded with the microphone and the audio is saved in the app's private storage with the pack. The app never records in the background or at any other time</td><td>Only if you send the pack to WhatsApp</td></tr>
           <tr><td>Location stored in your photos (EXIF GPS coordinates)</td><td>Shown as text in the photo's "Info" sheet. The app does not store it in its index or send it anywhere</td><td>No</td></tr>
@@ -117,6 +118,7 @@
         <li>No account or sign-up.</li>
         <li>No ads and no advertising SDKs.</li>
         <li>No Firebase, Crashlytics or analytics SDKs in the Google Play version.</li>
+        <li>We do not identify the people in your photos: we only group similar faces on your phone, and faces and their numeric representations never leave the device.</li>
         <li>We do not sell or share personal data.</li>
         <li>We do not access contacts, SMS, the camera or your device's current location (GPS or network).</li>
         <li>We do not use the microphone except while you record a voice for a sticker.</li>
@@ -148,7 +150,7 @@
       <p>You can revoke permissions at any time in system settings.</p>
 
       <h2>Storage and backups</h2>
-      <p>App data (index, thumbnails, preferences) lives in the app's private storage and is deleted when you uninstall. Your photos and videos stay in their folders. Sticker packs and their sounds are also kept in the app's private storage and are deleted when you uninstall. Android may include the app's settings (preferences, favorite folders, sticker packs) in your Google account's automatic backups, depending on your phone's settings. <strong>The gallery index, recognized text (OCR), people and faces are not included in that cloud backup</strong>: they are regenerated on the new phone. If you switch phones with a direct transfer, Android may copy them along with the rest of the app data.</p>
+      <p>App data (index, thumbnails, preferences) lives in the app's private storage and is deleted when you uninstall. Your photos and videos stay in their folders. Sticker packs and their sounds are also kept in the app's private storage and are deleted when you uninstall. Android may include in your Google account's automatic backups, depending on your phone's settings: the app's settings (including favorite folders and lock settings; the PIN is stored only as a cryptographic hash, not in plain text), the list of excluded folders and the folder covers you chose (folder paths), sticker packs and their sounds, and the vault's configuration data (its key, protected by your PIN; not the files you keep in it). <strong>The following are not included</strong>: the gallery index, recognized text (OCR), labels, people, faces and their numeric representations, and the names you gave to people. They are regenerated on the new phone, and names are not recovered. That automatic backup is managed by Google, not by the app. On Android 12 or later, if you switch phones with a direct transfer (cable or Wi‑Fi), Android may also copy that information (index, faces and names) to the new phone without going through the cloud; on Android 11 or earlier it is not copied. You can also create your own backup in a folder you choose (Settings): it includes settings, folder covers and stickers, but not the index, faces or people.</p>
 
       <h2>Children</h2>
       <p>The app is not directed to children under 13 and does not knowingly collect data from children.</p>
